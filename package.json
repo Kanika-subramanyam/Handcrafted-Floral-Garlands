@@ -3,5 +3,8 @@
     "@reduxjs/toolkit": "^2.9.0",
     "react-redux": "^9.2.0",
     "react-router-dom": "^7.9.3"
+  },
+  "devDependencies": {
+    "vite": "^7.1.10"
   }
 }
